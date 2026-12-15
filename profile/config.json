@@ -1,0 +1,68 @@
+{
+  "username": "yahiachokri928-hash",
+  "name": "YAHIA",
+  "role": "Full-Stack & Mobile Developer",
+  "subtitle": "CS Student @ ISET Bizerte",
+  "location": "Bizerte, Tunisia",
+  "photo": "avatar.jpg",
+  "about": [
+    "Seeking PFE Software Engineering Internship (Feb 2027)",
+    "Exploring Spring Cloud microservices, Kafka & Big Data",
+    "Shipped Sokna (Flutter/Firebase) & FoodExpress (MEAN)",
+    "Started CS Licence (DSI) at ISET Bizerte (2024)"
+  ],
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "PHP",
+    "Symfony",
+    "Angular",
+    "Vue.js",
+    "Node.js",
+    "Express",
+    "Flutter",
+    "Kotlin",
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB",
+    "Firebase",
+    "Docker",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "Sokna",
+      "url": "https://github.com/yahiachokri928-hash/Sokna",
+      "description": "Mobile apartment rental platform for Tunisia built with Clean Architecture & BLoC",
+      "language": "Dart",
+      "tags": ["Flutter", "Firebase", "Clean Architecture"]
+    },
+    {
+      "name": "FoodExpress",
+      "url": "https://github.com/SFE7/foodexpress-MEAN-stack",
+      "description": "Full-stack meal ordering & delivery platform with real-time order tracking",
+      "language": "TypeScript",
+      "tags": ["Angular", "Node.js", "MongoDB"]
+    },
+    {
+      "name": "MindSpark",
+      "url": "https://github.com/SFE7/MindSpark",
+      "description": "Collaborative cross-platform brainstorming app for real-time team workflows",
+      "language": "JavaScript",
+      "tags": ["Cross-Platform", "REST API", "Full-Stack"]
+    },
+    {
+      "name": "Rehla",
+      "url": "https://github.com/yahiachokri928-hash/rehla",
+      "description": "Travel and trip planning platform for organizing itineraries and bookings",
+      "language": "Java",
+      "tags": ["Full-Stack", "Web App", "Database"]
+    }
+  ],
+  "links": [
+    {"name": "Instagram", "url": "https://www.instagram.com/yahia_chokri"},
+    {"name": "GitHub", "url": "https://github.com/yahiachokri928-hash"},
+    {"name": "LinkedIn", "url": "https://www.linkedin.com/in/chokri-yahia/"},
+    {"name": "Email", "url": "mailto:yahiachokri928@gmail.com"}
+  ]
+}
